@@ -1,6 +1,6 @@
 {
   "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/taxiladeveloper/raja-tech-video-hub-updates/releases/download/v1.1/RajaTechVideoHub-1.1.apk",
-  "notes": "Bug fixes and improvements."
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/taxiladeveloper/raja-tech-video-hub-updates/releases/download/v1.2/RajaTechVideoHub-1.2.apk",
+  "notes": "Updated UI, auto-return timestamp resume, and share link improvements."
 }
