@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/taxiladeveloper/raja-tech-video-hub-updates/releases/download/v1.2/RajaTechVideoHub-1.2.apk",
-  "notes": "Updated UI, auto-return timestamp resume, and share link improvements."
+  "versionCode": 3,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/taxiladeveloper/raja-tech-video-hub-updates/releases/download/v1.3/RajaTechVideoHub_1.3.apk",
+  "notes": "Tom & Jerry 5s subscribe banner with 15m repeat cycle, aligned network speed indicator, and UI refinements."
 }
